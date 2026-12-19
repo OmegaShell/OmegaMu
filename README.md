@@ -3,9 +3,8 @@
 </p>
 
 <!-- omega-product-overview -->
-# Ω.Μ — OmegaMu
-
-### Cryptographic Messaging & Communication
+<h1 align="center">Ω.Μ — OmegaMu</h1>
+<p align="center"><strong>Cryptographic Messaging &amp; Communication</strong></p>
 
 OmegaMu is the communication layer of OmegaShell, designed to enable secure interaction between users, blockchain identities, applications and AI agents.
 
@@ -32,8 +31,15 @@ The current source baseline is derived from the [CID communication project](http
 
 [OmegaShell ecosystem](https://github.com/OmegaShell)
 
----
+
 <!-- end omega-product-overview -->
+
+## Upstream reference
+
+<details>
+<summary>Original CID (Crypto ID) documentation (expand)</summary>
 
 # cid
 Crypto ID
+
+</details>
