@@ -8,6 +8,28 @@
 
 OmegaMu is the communication layer of OmegaShell, designed to enable secure interaction between users, blockchain identities, applications and AI agents.
 
+<!-- omega-readiness-v1 -->
+
+## Development at a glance
+
+**Selected CID source** · ■■□□□ **2/5** · updated 2026-12-21
+
+CID is the sole selected communication foundation. CRID is retained only as historical research.
+
+**Source strategy:** Selected foundation: [CID](https://github.com/CIDChat/cid).
+
+**Next release gate:** Develop and verify the CID messaging frontend and profile integration.
+
+<details><summary>How to read readiness</summary>
+
+Readiness gates: 1. scope defined · 2. source baseline recorded · 3. runnable prototype demonstrated · 4. connected R&D acceptance · 5. launch acceptance. The bar counts evidenced sequential gates, not percentage of work or a delivery forecast.
+
+R&D publication on rpcnode.ir is independent of commercial deployment approval.
+
+</details>
+
+<!-- end omega-readiness-v1 -->
+
 ## Capabilities & Development Goals
 
 - Identity-based messaging
